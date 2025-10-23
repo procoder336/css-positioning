@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0 ;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+/* #car1{
+  height: 100px;
+  width: 200px;
+  border: 2px solid black;
+  background-color: red;
+  border-radius: 10px;
+}
+#car2{
+  height: 100px;
+  width: 200px;
+  border: 2px solid black;
+  background-color: blue;
+  border-radius: 10px;
+  position: absolute;
+  left: 25px;
+}
+#car3{
+  height: 100px;
+  width: 200px;
+  border: 2px solid black;
+  background-color: green;
+  border-radius: 10px;
+} */
+
+/* #box1{
+  height: 100px;
+  width: 100px;
+  background-color: aqua;
+  position: relative;
+}
+#box2{
+  height: 80px;
+  width: 80px;
+  background-color: blue;
+}
+#box3{
+  height: 20px;
+  width: 20px;
+  background-color: green;
+  position: absolute;
+  left: 120%;
+} */
+
+/* #main{
+  height: 2500px;
+  width: 100%;
+  background-color: rgb(6, 214, 6);
+}
+#box1{
+  height: 200px;
+  width: 200px;
+  background-color: orange;
+  position: fixed;
+  right: 0;
+} */
+
+#container1{
+  height: 2000px;
+  width: 100%;
+  background-color: rgb(12, 11, 11);
+}
+#container3{
+  height: 2000px;
+  width: 100%;
+  background-color: rgb(10, 10, 10);
+ 
+}
+#container2{
+  height: 100px;
+  width: 200px;
+  background-color: rgb(25, 4, 117);
+  position: sticky;
+  top: 0;
+}
